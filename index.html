@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Wedding Invite | Luna & Nyle</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background-color: #f3efe6;
+      /* Prevent scrolling on the landing page */
+      overflow: hidden; 
+      height: 100vh;
+      width: 100vw;
+    }
+    .font-fancy { font-family: 'Playfair Display', serif; }
+    .font-script { font-family: 'Great Vibes', cursive; }
+    
+    .fade-up {
+      animation: fadeUp 1.2s ease-out forwards;
+    }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+
+<body class="flex items-center justify-center p-4 md:p-8">
+
+  <div class="fade-up bg-white w-full max-w-5xl h-full max-h-[600px] md:max-h-[500px] flex flex-col md:flex-row shadow-2xl rounded-sm overflow-hidden border border-white/50">
+
+    <div class="relative w-full h-[35%] md:h-full md:w-1/2 overflow-hidden">
+      <img
+        src="images/index-photo.webp"
+        alt="Wedding Flowers"
+        class="absolute inset-0 w-full h-full object-cover"
+      />
+      <div class="absolute inset-3 border border-white/20 pointer-events-none"></div>
+    </div>
+
+    <div class="w-full h-[65%] md:h-full md:w-1/2 bg-[#fdfbf7] flex flex-col items-center justify-center text-center p-6 md:p-12 relative">
+      
+      <span class="font-script text-2xl md:text-3xl text-[#b8893b] mb-1">Our Wedding</span>
+
+      <h1 class="font-fancy text-4xl md:text-6xl text-[#2d3a30] leading-tight">
+        Luna <span class="italic font-normal text-3xl md:text-4xl text-[#b8893b]">&</span> Nyle
+      </h1>
+
+      <div class="w-12 h-[1px] bg-[#b8893b]/40 my-4 md:my-6"></div>
+
+      <div class="space-y-2 md:space-y-4 mb-6 md:mb-8">
+        <p class="tracking-[0.2em] text-[9px] md:text-xs text-gray-500 uppercase font-medium">
+          Save the Date
+        </p>
+        <p class="text-gray-600 text-xs md:text-sm font-light italic max-w-[240px] md:max-w-xs mx-auto leading-relaxed">
+          Join us as we exchange vows and begin our life together in love.
+        </p>
+      </div>
+
+      <button
+        onclick="openInvite()"
+        class="bg-[#2d3a30] text-white px-8 py-3 md:py-4 transition-all duration-300 hover:bg-[#b8893b] active:scale-95 shadow-md"
+      >
+        <span class="tracking-[0.3em] text-[10px] uppercase font-medium">Open Invitation</span>
+      </button>
+
+      <p class="mt-6 md:mt-8 text-[9px] tracking-[0.2em] text-gray-400 uppercase">
+        Sat, 21 Feb 2026 &bull; Italy
+      </p>
+
+    </div>
+  </div>
+
+  <script>
+    function openInvite() {
+      document.body.style.transition = "opacity 0.5s ease";
+      document.body.style.opacity = "0";
+      setTimeout(() => {
+        window.location.href = "home.html";
+      }, 500);
+    }
+  </script>
+
+</body>
+</html>
