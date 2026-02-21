@@ -5,7 +5,7 @@ A high-end, cinematic, "One-View" wedding invitation and website built with **Ta
 ---
 
 ## Live Website
-You can view the live invitation here:  
+You can view the live invitation here:  https://codebloom9.github.io/Wedding-Website/
 
 
 ---
